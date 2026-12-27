@@ -656,7 +656,7 @@
               const v = o.get(top + j, left + k), x = 11 + 28 * k;
               const str = v === null ? '' : v === undefined ? 'ERROR' : shortNumber(v.n, 27);
               f.text(str, x + 28 - L.textBox(str, true).w, y, true);
-              if (top + j === r && left + k === c) f.invert(x, y - (j ? 1 : 0), 28, j ? 6 : 5);
+              if (top + j === r && left + k === c) f.invert(x, y - 1, 28, 7);
             }
           }
           const low = { set: (x, y) => f.set(x, y + 24), text: () => {}, clear: () => {}, set cursor(q) { f.cursor = { ...q, y: q.y + 24 }; } };
