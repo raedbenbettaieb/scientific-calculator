@@ -2,7 +2,14 @@
 
 A scientific calculator for Windows, modelled on the layout and behaviour of the fx-991ES PLUS (2nd edition). It is not made by or affiliated with Casio.
 
-## Run it
+## Download
+
+1. Get `Scientific-Calculator-win-x64.zip` from the [latest release](https://github.com/raedbenbettaieb/scientific-calculator/releases/latest).
+2. Unzip it and open `Scientific Calculator.exe`. Keep it in its folder, next to the other files.
+
+It needs 64-bit Windows 10 or later. The app is not signed, so Windows may show a warning the first time: choose **More info**, then **Run anyway**.
+
+## Run it from source
 
 ```
 npm install
