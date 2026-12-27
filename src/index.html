@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>Scientific Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="case">
+  <header class="head">
+    <div class="tools">
+      <button id="help" title="Keyboard shortcuts" aria-label="Keyboard shortcuts">?</button>
+      <button id="pin" title="Keep on top" aria-label="Keep on top" aria-pressed="false"><svg viewBox="0 0 12 12"><path d="M4 1.5h4M4.6 1.5v3.2L3 6.8h6L7.4 4.7V1.5M6 6.8v4"/></svg></button>
+      <button id="min" title="Minimize" aria-label="Minimize"><svg viewBox="0 0 12 12"><path d="M2.5 6h7"/></svg></button>
+      <button id="close" title="Close" aria-label="Close"><svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6"/></svg></button>
+    </div>
+    <div class="brand">
+      <div><b>SCIENTIFIC</b><span>fx-PC <i>PLUS</i></span><em>NATURAL DISPLAY</em></div>
+      <div class="solar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+  </header>
+  <section class="bezel">
+    <div class="lcd" id="lcd">
+      <div class="flags" id="flags" aria-hidden="true"></div>
+      <canvas id="screen" role="img" aria-label="Calculator display"></canvas>
+    </div>
+  </section>
+  <section class="pad" id="pad"></section>
+  <aside class="sheet" id="sheet" hidden>
+    <h2>Keyboard shortcuts</h2>
+    <dl id="keys"></dl>
+    <button id="sheetClose">Close</button>
+  </aside>
+</main>
+<script src="engine.js"></script>
+<script src="lcd.js"></script>
+<script src="calc.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

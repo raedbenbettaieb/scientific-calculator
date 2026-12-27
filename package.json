@@ -1,0 +1,17 @@
+{
+  "name": "scientific-calculator",
+  "productName": "Scientific Calculator",
+  "version": "1.0.0",
+  "description": "Desktop scientific calculator with natural textbook display, modelled on the fx-991ES PLUS",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test \"test/*.test.js\"",
+    "build": "electron-packager . \"Scientific Calculator\" --platform=win32 --arch=x64 --out=dist --overwrite --asar --icon=assets/icon.ico --ignore=\"^/dist\" --ignore=\"^/test\" --ignore=\"^/\\.claude\""
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  }
+}
